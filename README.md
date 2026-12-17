@@ -43,6 +43,8 @@ An interactive dashboard on how Seattle Airbnb prices change with bedrooms and l
 - About 70% of listings have 1 bedroom, and average price by zipcode ranges from $65 to $207.
 - Skills: joining tables, maps, line and bar charts, dashboard filters.
 
+![Seattle Airbnb Dashboard](03-tableau-seattle-airbnb/dashboard.png)
+
 **[View the project](03-tableau-seattle-airbnb)** · **[Open the interactive dashboard](https://public.tableau.com/app/profile/kelvin.barcelona/viz/SeattleAirbnbDashboard_17975323341260/Dashboard1)**
 
 ## Coming Soon
