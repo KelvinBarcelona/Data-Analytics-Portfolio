@@ -47,9 +47,20 @@ An interactive dashboard on how Seattle Airbnb prices change with bedrooms and l
 
 **[View the project](03-tableau-seattle-airbnb)** · **[Open the interactive dashboard](https://public.tableau.com/app/profile/kelvin.barcelona/viz/SeattleAirbnbDashboard_17975323341260/Dashboard1)**
 
+### 4. Data Professional Survey Dashboard (Power BI)
+
+A dashboard on a survey of 630 data professionals: pay by job title, favorite languages, and job satisfaction.
+
+- Data Scientists earn the most (about $94K average), and Python is the favorite language of 67% of survey takers.
+- Survey takers rate their work/life balance 5.7 out of 10, but their salary only 4.3 out of 10.
+- Skills: data cleaning, calculated columns, bar charts, gauges, cards, chart formatting.
+
+![Data Professional Survey Dashboard](04-powerbi-data-survey/dashboard.png)
+
+**[View the project](04-powerbi-data-survey)**
+
 ## Coming Soon
 
-- **Data professional survey dashboard** (Power BI)
 - **Python data cleaning and exploration project** (pandas)
 
 ## Contact
