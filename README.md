@@ -35,9 +35,18 @@ An interactive dashboard that explores which customer traits are linked to buyin
 
 **[View the project](02-excel-bike-sales)**
 
+### 3. Seattle Airbnb Dashboard (Tableau)
+
+An interactive dashboard on how Seattle Airbnb prices change with bedrooms and location.
+
+- Average price rises with every extra bedroom, from $96 (1 bedroom) to $585 (6 bedrooms).
+- About 70% of listings have 1 bedroom, and average price by zipcode ranges from $65 to $207.
+- Skills: joining tables, maps, line and bar charts, dashboard filters.
+
+**[View the project](03-tableau-seattle-airbnb)** · **[Open the interactive dashboard](https://public.tableau.com/app/profile/kelvin.barcelona/viz/SeattleAirbnbDashboard_17975323341260/Dashboard1)**
+
 ## Coming Soon
 
-- **Seattle Airbnb dashboard** (Tableau)
 - **Data professional survey dashboard** (Power BI)
 - **Python data cleaning and exploration project** (pandas)
 
